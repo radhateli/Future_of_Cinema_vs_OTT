@@ -1,0 +1,5 @@
+predictor,n,chi_square,df,p_value,cramers_v,min_expected_count,cells_expected_below_5,total_cells,assumptions_warning
+Gender_Analysis,81,5.053813902710962,2,0.07990579095071534,0.24978543638691092,3.197530864197531,2,6,Expected counts sparse; use exact/Monte Carlo or substantively justified category consolidation before inferential claims
+Age_Analysis,81,4.979685379950374,6,0.5464212584702133,0.1753248374922075,0.08641975308641975,7,12,Expected counts sparse; use exact/Monte Carlo or substantively justified category consolidation before inferential claims
+City_Analysis,80,1.9769120580227633,4,0.740005577069244,0.1111561980397057,1.3125,3,9,Expected counts sparse; use exact/Monte Carlo or substantively justified category consolidation before inferential claims
+OTT_Hours_Analysis,78,24.497581862633766,8,0.001890262314945873,0.39627740431512026,0.1794871794871795,9,15,Expected counts sparse; use exact/Monte Carlo or substantively justified category consolidation before inferential claims
